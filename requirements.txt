@@ -1,0 +1,4 @@
+# Dipendenze per l'analisi dei risultati (Fase 4).
+# Gli algoritmi core (Fasi 1-3) usano solo la libreria standard di Python.
+pandas>=3.0
+matplotlib>=3.10
